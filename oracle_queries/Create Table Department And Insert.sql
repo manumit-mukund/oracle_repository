@@ -31,6 +31,10 @@ INSERT INTO department VALUES ( 5,
                                 'IT',
                                 'BANGALORE' );
 
+INSERT INTO department VALUES ( 6,
+                                'FINANCE',
+                                'MUMBAI' );
+
 COMMIT;
 
 SELECT
