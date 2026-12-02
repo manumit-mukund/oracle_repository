@@ -6,7 +6,7 @@ CREATE TABLE employee_income (
     salary NUMBER(10),
     deptid NUMBER(2, 0),
     doj    DATE,
-    CONSTRAINT fk_deptno FOREIGN KEY ( deptid )
+    CONSTRAINT fk_deptid FOREIGN KEY ( deptid )
         REFERENCES department ( deptid )
 );
 
@@ -128,6 +128,16 @@ INSERT INTO employee_income (
            'E10',
            59000,
            5,
+           sysdate - 29 );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    doj
+) VALUES ( 11,
+           'E11',
+           11000,
            sysdate - 29 );
 
 COMMIT;
