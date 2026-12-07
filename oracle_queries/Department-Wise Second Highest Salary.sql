@@ -10,7 +10,7 @@ WHERE
         FROM
             employee_income e2
         WHERE
-            e2.deptid = e1.deptid
+            e1.deptid = e2.deptid
     )
 GROUP BY
     deptid;
