@@ -28,9 +28,93 @@ INSERT INTO employee_income (
     salary,
     deptid,
     doj
+) VALUES ( 11,
+           'E11',
+           10000,
+           1,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
+) VALUES ( 111,
+           'E111',
+           20000,
+           1,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
+) VALUES ( 1111,
+           'E1111',
+           40000,
+           1,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
+) VALUES ( 11111,
+           'E11111',
+           500,
+           1,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
 ) VALUES ( 2,
            'E2',
            20000,
+           2,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
+) VALUES ( 22,
+           'E22',
+           30000,
+           2,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
+) VALUES ( 222,
+           'E222',
+           40000,
+           2,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
+) VALUES ( 2222,
+           'E2222',
+           50000,
            2,
            sysdate );
 
@@ -52,47 +136,11 @@ INSERT INTO employee_income (
     salary,
     deptid,
     doj
-) VALUES ( 4,
-           'E4',
-           50000,
-           4,
-           sysdate );
-
-INSERT INTO employee_income (
-    empid,
-    name,
-    salary,
-    deptid,
-    doj
-) VALUES ( 5,
-           'E5',
-           20000,
-           1,
-           sysdate );
-
-INSERT INTO employee_income (
-    empid,
-    name,
-    salary,
-    deptid,
-    doj
-) VALUES ( 6,
-           'E6',
-           30000,
-           2,
-           sysdate );
-
-INSERT INTO employee_income (
-    empid,
-    name,
-    salary,
-    deptid,
-    doj
-) VALUES ( 7,
-           'E7',
+) VALUES ( 33,
+           'E33',
            40000,
            3,
-           sysdate - 31 );
+           sysdate );
 
 INSERT INTO employee_income (
     empid,
@@ -100,45 +148,23 @@ INSERT INTO employee_income (
     salary,
     deptid,
     doj
-) VALUES ( 8,
-           'E8',
+) VALUES ( 333,
+           'E333',
+           50000,
+           3,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
+) VALUES ( 3333,
+           'E3333',
            60000,
-           5,
-           sysdate - 32 );
-
-INSERT INTO employee_income (
-    empid,
-    name,
-    salary,
-    deptid,
-    doj
-) VALUES ( 9,
-           'E9',
-           60000,
-           5,
-           sysdate - 28 );
-
-INSERT INTO employee_income (
-    empid,
-    name,
-    salary,
-    deptid,
-    doj
-) VALUES ( 10,
-           'E10',
-           59000,
-           5,
-           sysdate - 29 );
-
-INSERT INTO employee_income (
-    empid,
-    name,
-    salary,
-    doj
-) VALUES ( 11,
-           'E11',
-           11000,
-           sysdate - 29 );
+           3,
+           sysdate );
 
 COMMIT;
 
