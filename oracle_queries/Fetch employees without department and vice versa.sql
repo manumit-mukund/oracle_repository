@@ -21,3 +21,15 @@ WHERE
         FROM
             employee_income
     );
+
+SELECT
+    *
+FROM
+    department
+WHERE
+    deptid NOT IN (
+        SELECT DISTINCT
+            ( deptid )
+        FROM
+            employee_income
+    );
