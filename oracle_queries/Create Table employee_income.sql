@@ -76,6 +76,18 @@ INSERT INTO employee_income (
     salary,
     deptid,
     doj
+) VALUES ( 111111,
+           'E111111',
+           10000,
+           1,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
 ) VALUES ( 2,
            'E2',
            20000,
