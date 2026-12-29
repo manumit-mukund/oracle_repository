@@ -19,7 +19,6 @@ INSERT INTO employee_income (
 ) VALUES ( 1,
            'E1',
            10000,
-           1,
            sysdate );
 
 INSERT INTO employee_income (
@@ -176,6 +175,18 @@ INSERT INTO employee_income (
            'E3333',
            60000,
            3,
+           sysdate );
+
+INSERT INTO employee_income (
+    empid,
+    name,
+    salary,
+    deptid,
+    doj
+) VALUES ( 4,
+           'E4',
+           60000,
+           NULL,
            sysdate );
 
 COMMIT;
