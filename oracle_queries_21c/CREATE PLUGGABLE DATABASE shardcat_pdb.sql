@@ -62,7 +62,7 @@ ALTER USER gsmcatuser IDENTIFIED BY gsmcatuser;
 
 SET ORACLE_SID=SCAT
 
-  sqlplus shard_admin / shard_admin@ localhost :1521 / shardcat_pdb add gsm - gsm gsm1 - catalog 127.0.0.1 :1521 :shardcat_pdb
+  -- sqlplus shard_admin / shard_admin@ localhost :1521 / shardcat_pdb add gsm - gsm gsm1 - catalog 127.0.0.1 :1521 :shardcat_pdb
         
 -- Coomand prompt
 
